@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: SSH into Azure VM and deploy
-        uses: appleboy/ssh-action@v1.2.4
+        uses: appleboy/ssh-action@v1.2.5
         with:
           host: ${{ secrets.AZURE_VM_HOST }}
           username: ${{ secrets.AZURE_VM_USER }}
